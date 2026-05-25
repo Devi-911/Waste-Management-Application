@@ -81,7 +81,7 @@ export default function ResidentDashboard({
             <div>
               <div className="flex items-center gap-2">
                 <span className="font-bold text-base tracking-tight">{resident.name}</span>
-                <span className="inline-flex items-center gap-1 text-[9px] bg-emerald-500/20 text-emerald-400 px-2 py-0.5 rounded font-bold uppercase tracking-wider border border-emerald-500/30">
+                <span className="inline-flex items-center gap-1 text-[9px] bg-emerald-50/20 text-emerald-400 px-2 py-0.5 rounded font-bold uppercase tracking-wider border border-emerald-500/30">
                   <CheckCircle className="w-3 h-3 stroke-[2.5]" /> Verified Citizen
                 </span>
               </div>
@@ -99,6 +99,16 @@ export default function ResidentDashboard({
             </span>
             <span className="text-[10px] text-slate-400">{ward.governingBody}</span>
           </div>
+        </div>
+      </div>
+
+      {/* Citizen Interactive Help Tip */}
+      <div className="bg-emerald-50 border-l-4 border-emerald-600 p-3 rounded-r shadow-xs text-xs text-emerald-950 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div className="flex-1">
+          <span className="font-extrabold uppercase tracking-wide text-[9px] text-emerald-800 block">💡 CITIZEN SIMULATOR NOTE</span>
+          <p className="mt-0.5 font-medium leading-normal text-[11px] text-emerald-900">
+            Click anywhere on the map simulator to <strong>relocate your residence coordinate</strong>. To test how the 500m proximity sound alerts play out, tap the <strong>🚛 Driver</strong> lock in the top header and start the vehicle simulation!
+          </p>
         </div>
       </div>
 
